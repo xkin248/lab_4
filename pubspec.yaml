@@ -1,23 +1,20 @@
-name: rajang_river_cruise
-description: CSS3344 Lab 03 - Rajang River Cruise MVVM Flutter App
+name: style_ts
+description: StyleTS Lab 4
 publish_to: none
 version: 1.0.0+1
-
 environment:
-  sdk: '>=3.3.0 <4.0.0'
-
+  sdk: ^3.13.7
 dependencies:
   flutter:
     sdk: flutter
-  cupertino_icons: ^1.0.8
-  url_launcher: ^6.3.1
-
+  camera: ^0.12.2
+  sqflite: any
+  path: any
+  crypto: any
+  flutter_secure_storage: any
 dev_dependencies:
   flutter_test:
     sdk: flutter
-  flutter_lints: ^5.0.0
-
+  sqflite_common_ffi: any
 flutter:
   uses-material-design: true
-  assets:
-    - assets/images/rajang_river.jpg
